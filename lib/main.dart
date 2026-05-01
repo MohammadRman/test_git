@@ -31,3 +31,15 @@ class MyHomePage extends StatelessWidget {
 }
 
 
+class B1 extends StatelessWidget {
+  const B1({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: Center(
+        child: Text('B1'),
+      ),
+    );
+  }
+}
